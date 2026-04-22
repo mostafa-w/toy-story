@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Toy Story Universe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="parallax-layer layer-back" data-speed="0.18"></div>
+  <div class="parallax-layer layer-mid" data-speed="0.33"></div>
+
+  <header class="hero">
+    <div class="hero-top">
+      <p class="tag">Animated Adventure Collection</p>
+      <button id="themeToggle" class="mode-btn" aria-label="Toggle dark light mode">Light Mode</button>
+    </div>
+    <h1 class="neon-title">Toy Story</h1>
+    <p>
+      Explore the full Toy Story journey, from the first adventure to the latest chapter.
+      Discover key moments and rate each part.
+    </p>
+    <button id="jumpBtn" class="neon-btn">See Movie Parts</button>
+  </header>
+
+  <main>
+    <section id="parts" class="panel">
+      <div class="section-head">
+        <h2>Movie Parts</h2>
+        <p>Select a part to view the story snapshot.</p>
+      </div>
+
+      <div class="part-buttons">
+        <button class="part-btn active" data-part="1">Toy Story (1995)</button>
+        <button class="part-btn" data-part="2">Toy Story 2 (1999)</button>
+        <button class="part-btn" data-part="3">Toy Story 3 (2010)</button>
+        <button class="part-btn" data-part="4">Toy Story 4 (2019)</button>
+      </div>
+
+      <article id="partCard" class="part-card">
+        <h3 id="partTitle">Toy Story (1995)</h3>
+        <p id="partText">Woody and Buzz begin as rivals and become true friends while finding their way back to Andy.</p>
+      </article>
+    </section>
+
+    <section class="panel">
+      <h2>Rate Each Part</h2>
+      <p class="soft">Click stars to set your rating. Your ratings are saved in your browser.</p>
+
+      <div id="ratings" class="ratings-grid">
+        <article class="rating-card" data-movie="Toy Story (1995)">
+          <h3>Toy Story (1995)</h3>
+          <div class="stars" data-key="ts1"></div>
+        </article>
+        <article class="rating-card" data-movie="Toy Story 2 (1999)">
+          <h3>Toy Story 2 (1999)</h3>
+          <div class="stars" data-key="ts2"></div>
+        </article>
+        <article class="rating-card" data-movie="Toy Story 3 (2010)">
+          <h3>Toy Story 3 (2010)</h3>
+          <div class="stars" data-key="ts3"></div>
+        </article>
+        <article class="rating-card" data-movie="Toy Story 4 (2019)">
+          <h3>Toy Story 4 (2019)</h3>
+          <div class="stars" data-key="ts4"></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel split">
+      <div>
+        <h2>Main Characters</h2>
+        <ul>
+          <li>Woody: The loyal cowboy leader.</li>
+          <li>Buzz Lightyear: The brave space ranger.</li>
+          <li>Jessie: The energetic and fearless cowgirl.</li>
+          <li>Bo Peep: The independent and clever ally.</li>
+        </ul>
+      </div>
+      <div class="fact-box">
+        <h3>Fun Fact Generator</h3>
+        <p id="factText">The original Toy Story was the first fully computer-animated feature film.</p>
+        <button id="factBtn" class="neon-btn ghost">Show Another Fact</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Toy Story fan page made for movie lovers and animation enthusiasts.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
